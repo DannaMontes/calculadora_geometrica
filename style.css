@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #eb7474, #e5acac);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+header.site-header {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background: rgba(255, 255, 255, 0.3);
+  width: 100%;
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+header h1 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ab66ff, #5e84ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitulo {
+  color: #333;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.figuras-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem;
+}
+
+.nav-btn {
+  background: #fff;
+  border: 2px solid transparent;
+  border-radius: 25px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.nav-btn.active {
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: #fff;
+  border-color: #ff9966;
+}
+
+.app-container {
+  background: #fff;
+  border-radius: 5px;
+  width: 90%;
+  max-width: 430px;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 5rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.pantalla h2 {
+  color: #ff5e62;
+  margin-bottom: 0.8rem;
+}
+
+.pantalla img {
+  width: 120px;
+  margin-bottom: 0.8rem;
+}
+
+input {
+  display: block;
+  width: 80%;
+  margin: 0.4rem auto;
+  padding: 0.6rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #ff5e62;
+  box-shadow: 0 0 5px rgba(255,94,98,0.5);
+}
+
+button.calcular {
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  border: none;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0.6rem;
+  transition: 0.3s;
+}
+
+button.calcular:hover {
+  background: linear-gradient(90deg, #fcb045, #fd1d1d);
+  transform: scale(1.05);
+}
+
+.resultado {
+  margin-top: 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+footer.site-footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #222;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .nav-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .app-container {
+    width: 95%;
+    padding: 1rem;
+  }
+
+  input {
+    width: 90%;
+  }
+}

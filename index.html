@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora Geométrica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <h1>Calculadora Geométrica</h1>
+      <p class="subtitulo">Perímetros - Áreas - Volúmenes </p>
+      <p> Selecciona una figura</p> 
+    </div>
+  </header>
+
+  <nav class="figuras-menu" aria-label="Seleccionar figura">
+    <button class="nav-btn active" data-figura="triangulo"> Triángulo</button>
+    <button class="nav-btn" data-figura="cuadrado"> Cuadrado</button>
+    <button class="nav-btn" data-figura="circulo"> Círculo</button>
+    <button class="nav-btn" data-figura="cubo">Cubo</button>
+    <button class="nav-btn" data-figura="esfera"> Esfera</button>
+    <button class="nav-btn" data-figura="cilindro">Cilindro</button>
+    
+  </nav>
+
+  <main id="app" class="app-container" role="main">
+    <section id="pantalla" class="pantalla">
+      <p>Selecciona una figura en el menú para empezar.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Programación Web</p>
+  </footer>
+
+  <script src="logica.js" defer></script>
+</body>
+</html>
